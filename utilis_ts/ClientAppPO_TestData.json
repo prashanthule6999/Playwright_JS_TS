@@ -1,0 +1,23 @@
+[
+    {
+        "app_url": "https://rahulshettyacademy.com/client",
+        "email_id": "prashant2025@gmail.com",
+        "password": "Prashant@2025",
+        "productToBuy": "ADIDAS ORIGINAL",
+        "country": "India"
+    },
+    {
+        "app_url": "https://rahulshettyacademy.com/client",
+        "email_id": "anshika@gmail.com",
+        "password": "Iamking@000",
+        "productToBuy": "ZARA COAT 3",
+        "country": "Cuba"
+    },
+    {
+        "app_url": "https://rahulshettyacademy.com/client",
+        "email_id": "rahulshetty@gmail.com",
+        "password": "Iamking@000",
+        "productToBuy": "IPHONE 13 PRO",
+        "country": "Spain"
+    }
+]

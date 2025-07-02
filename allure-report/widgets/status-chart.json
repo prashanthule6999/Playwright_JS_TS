@@ -1,0 +1,1 @@
+[{"uid":"6ca35dbdb5d757c2","name":"@Web Unique GetBy Locator","time":{"start":1750522478446,"stop":1750522479910,"duration":1464},"status":"passed","severity":"normal"},{"uid":"ecb8366e581a3bb2","name":"@Web Client App Playwright Test","time":{"start":1750522452558,"stop":1750522458241,"duration":5683},"status":"passed","severity":"normal"}]

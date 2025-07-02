@@ -1,0 +1,48 @@
+import { chromium, defineConfig, devices } from '@playwright/test';
+import { trace } from 'console';
+import { permission } from 'process';
+
+const config = ({
+  testDir: './tests',
+  retries: 0,
+  //workers: 0,
+  headless: false,
+  timeout: 30 * 1000,
+  expect: {
+    timeout: 5000
+  },
+  reporter: 'html',
+  //reporter: [
+  //  ['line'], 
+  //  ['allure-playwright', {
+  //   resultsDir: 'allure-results', // Optional: specify directory for allure results
+  //  }],
+  // ],
+  projects: [
+    {
+      name: 'chrome',
+      use: {
+        browserName: 'chromium',
+        headless: true,
+        screenshot: 'on',
+        trace: 'retain-on-failure', //'retain-on-failure'
+        //viewport: { width: 720, height: 720 },
+        //...devices['Pixel 7'],
+        permissions: ['geolocation'],
+        ignoreHttpsErrors: true,
+        video: 'retain-on-failure'
+      }
+    },
+    {
+      name: 'safari',
+      use: {
+        browserName: 'webkit',
+        headless: true,
+        screenshot: 'off',
+        trace: 'on'//'retain-on-failure'
+      }
+    }
+  ]
+});
+
+module.exports = config
