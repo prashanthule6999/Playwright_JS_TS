@@ -50,6 +50,6 @@ test('Visual Comparison', async ({ page }) => {
     // Validating Visibility
     await page.goto('https://www.google.co.in/');
     await page.waitForLoadState('load');
-    expect(await page.screenshot()).toMatchSnapshot('/home/runner/work/Playwright_JS_TS/Playwright_JS_TS/tests/MoreValidations.spec.js-snapshots/Landing.png');
+    expect(await page.screenshot()).toMatchSnapshot('landing.png');
 
 });

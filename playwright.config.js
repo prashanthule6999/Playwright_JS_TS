@@ -1,11 +1,12 @@
 import { chromium, defineConfig, devices } from '@playwright/test';
 import { trace } from 'console';
 import { permission } from 'process';
+import { path } from 'path'; 
 
 const config = ({
   testDir: './tests',
-  retries: 0,
-  //workers: 0,
+  retries: 1,
+  workers: 5,
   headless: false,
   timeout: 30 * 1000,
   expect: {
@@ -21,6 +22,7 @@ const config = ({
   projects: [
     {
       name: 'chrome',
+      testDir: './tests',
       use: {
         browserName: 'chromium',
         headless: true,
@@ -30,7 +32,8 @@ const config = ({
         //...devices['Pixel 7'],
         permissions: ['geolocation'],
         ignoreHttpsErrors: true,
-        video: 'retain-on-failure'
+        video: 'retain-on-failure',
+        snapshotPathTemplate: '{testDir}/__snapshots__/{testFilePath}-{arg}{ext}'
       }
     },
     {
