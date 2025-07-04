@@ -26,7 +26,7 @@ test('Pop-ups & Frame Validations', async ({ page }) => {
     const framePage = page.frameLocator('#courses-iframe');
     await framePage.locator('li a[href="lifetime-access"]:visible').click();
     const text = await framePage.locator('.text h2').textContent();
-    console.log(text.split(' ')[1]);
+    //console.log(text.split(' ')[1]);
 
     // Switching back to parent frame
     await page.locator('[value="radio3"]').check();
