@@ -27,7 +27,7 @@ async function readExcel(worksheet, searchText) {
 
 test('Upload Download Excel Validation', async ({ page }) => {
 
-    const filePath = '../Playwright_Automation/download.xlsx';
+    const filePath = '../download.xlsx';
     const searchText = 'Apple';
     const replaceText = 2025;
     const changePrice = { rowChange: 0, colChange: 2 }; // we call it as delta
