@@ -1,7 +1,7 @@
 import { chromium, defineConfig, devices } from '@playwright/test';
 import { trace } from 'console';
 import { permission } from 'process';
-import { path } from 'path'; 
+import path from 'path'; 
 console.log('Snapshot Path:',path.resolve(__dirname, '../__snapshots__/'));
 
 const config = ({
